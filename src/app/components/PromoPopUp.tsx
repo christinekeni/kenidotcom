@@ -64,6 +64,13 @@ export function PromoPopup({
     }
   };
 
+  // Function to handle pre-save with link
+  const handlePreSave = () => {
+    if (preSaveLink) {
+      window.open(preSaveLink, '_blank');
+    }
+  };
+
   return (
     <AnimatePresence>
       {isOpen && (
@@ -176,6 +183,16 @@ export function PromoPopup({
                         )}
                       </button>
                     </form>
+
+                    {/* OR you could add a separate button for the preSaveLink */}
+                    <div className="mt-3 text-center">
+                      <button
+                        onClick={handlePreSave}
+                        className="text-xs text-foreground/40 hover:text-primary font-sans transition-colors underline"
+                      >
+                        Or pre-save directly →
+                      </button>
+                    </div>
 
                     {/* Social platform icons */}
                     <div className="flex items-center gap-3 justify-center mt-4">
