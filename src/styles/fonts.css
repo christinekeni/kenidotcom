@@ -1,1 +1,21 @@
+/* src/styles/fonts.css */
+
+/* Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap');
+
+/* Jutenka Font - from public folder */
+@font-face {
+  font-family: 'Jutenka';
+  src: url('/fonts/jutenka-font/Jutenka-BF6434e6ae98fde.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Jutenka';
+  src: url('/fonts/jutenka-font/Jutenka-BF6434e6aee5511.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

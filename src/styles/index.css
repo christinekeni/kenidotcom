@@ -2,3 +2,8 @@
 @import './tailwind.css';
 @import "tw-animate-css";
 @import './theme.css';
+
+/* Test that fonts.css is working */
+.test-font {
+  font-family: 'Jutenka', sans-serif;
+}

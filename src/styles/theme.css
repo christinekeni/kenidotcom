@@ -1,81 +1,83 @@
 @custom-variant dark (&:is(.dark *));
 :root {
   --font-size: 16px;
-  --background: #FCF8F0;           /* Creamy Off-White - cleaner canvas */
-  --foreground: #1A1A1A;           /* Deep Charcoal - high readability */
-  --card: #FFFFFF;                 
-  --card-foreground: #1A1A1A;    
-  --popover: #FCF8F0;            
-  --popover-foreground: #1A1A1A; 
-  --primary: #F7C325;              /* Sunshine Yellow - energetic primary */
-  --primary-foreground: #1A1A1A;   /* Dark text on yellow for contrast */
-  --secondary: #4B6F28;            /* Lush Green - for grounding elements */
-  --secondary-foreground: #FFFFFF; 
-  --muted: rgba(75, 111, 40, 0.1);  /* Green with opacity */
-  --muted-foreground: #4B6F28;   
-  --accent: #E91E63;               /* Electric Pink - for that pop! */
-  --accent-foreground: #FFFFFF;  
-  --destructive: #BF360C;          /* Terracotta Red - matches the earthy vibe */
-  --destructive-foreground: #ffffff;
-  --border: rgba(75, 111, 40, 0.2); 
+  --background: #FFFFFF;           /* Clean white - lets colors pop */
+  --foreground: #281918;           /* Deep Espresso for text */
+  --card: #F7C8E4;                 /* Soft Pink cards - delicate */
+  --card-foreground: #281918;    
+  --popover: #FFFFFF;            
+  --popover-foreground: #281918; 
+  --primary: #9E1B4A;              /* Vibrant Magenta - hero color */
+  --primary-foreground: #FFFFFF;   
+  --secondary: #591521;            /* Burgundy - grounding */
+  --secondary-foreground: #F7C8E4; 
+  --muted: rgba(158, 27, 74, 0.08); /* Magenta tint */
+  --muted-foreground: #591521;   
+  --accent: #49191D;               /* Dark Cherry */
+  --accent-foreground: #F7C8E4;    
+  --destructive: #281918;          
+  --destructive-foreground: #F7C8E4;
+  --border: rgba(89, 21, 33, 0.15); 
   --input: transparent;
-  --input-background: rgba(247, 195, 37, 0.1); /* Subtle Yellow tint */
-  --switch-background: #4B6F28;   
+  --input-background: rgba(158, 27, 74, 0.06);
+  --switch-background: #9E1B4A;   
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  --ring: #F7C325;                
-  --chart-1: #F7C325;              /* Yellow */
-  --chart-2: #4B6F28;              /* Green */
-  --chart-3: #E91E63;              /* Pink */
-  --chart-4: #BF360C;              /* Terracotta */
-  --chart-5: #1A1A1A;              /* Charcoal */
+  --ring: #9E1B4A;                
+  --chart-1: #9E1B4A;              
+  --chart-2: #591521;              
+  --chart-3: #49191D;              
+  --chart-4: #281918;              
+  --chart-5: #F7C8E4;              
   --radius: 0.625rem;
-  --sidebar: #4B6F28;              /* Lush Green for sidebar */
-  --sidebar-foreground: #FCF8F0;  
-  --sidebar-primary: #F7C325;      
-  --sidebar-primary-foreground: #1A1A1A;
-  --sidebar-accent: #E91E63;       
-  --sidebar-accent-foreground: #FFFFFF;
-  --sidebar-border: rgba(252, 248, 240, 0.1); 
-  --sidebar-ring: #F7C325;         
+  --sidebar: #281918;              
+  --sidebar-foreground: #F7C8E4;  
+  --sidebar-primary: #9E1B4A;      
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #49191D;       
+  --sidebar-accent-foreground: #F7C8E4;
+  --sidebar-border: rgba(247, 200, 228, 0.1); 
+  --sidebar-ring: #9E1B4A;         
 }
 
 .dark {
-  --background: #1A1A1A;           /* Deep Charcoal background */
-  --foreground: #FCF8F0;           /* Creamy text */
-  --card: #2A2A2A;                
-  --card-foreground: #FCF8F0;     
-  --popover: #1A1A1A;             
-  --popover-foreground: #FCF8F0;  
-  --primary: #F7C325;              /* Keeps the yellow punch */
-  --primary-foreground: #1A1A1A;  
-  --secondary: #4B6F28;            
-  --secondary-foreground: #FCF8F0; 
-  --muted: rgba(252, 248, 240, 0.1); 
-  --muted-foreground: #FCF8F0;     
-  --accent: #E91E63;               
-  --accent-foreground: #FFFFFF;    
-  --destructive: #BF360C;          
-  --destructive-foreground: #ffffff;
-  --border: rgba(252, 248, 240, 0.2); 
+  --background: #1A0E0F;           /* Almost black with warmth */
+  --foreground: #F7C8E4;           
+  --card: #281918;                 
+  --card-foreground: #F7C8E4;     
+  --popover: #1A0E0F;             
+  --popover-foreground: #F7C8E4;  
+  --primary: #9E1B4A;              
+  --primary-foreground: #FFFFFF;  
+  --secondary: #591521;            
+  --secondary-foreground: #F7C8E4; 
+  --muted: rgba(247, 200, 228, 0.08); 
+  --muted-foreground: #F7C8E4;     
+  --accent: #49191D;               
+  --accent-foreground: #F7C8E4;    
+  --destructive: #F7C8E4;          
+  --destructive-foreground: #1A0E0F;
+  --border: rgba(247, 200, 228, 0.15); 
   --input: transparent;
-  --input-background: rgba(75, 111, 40, 0.3); 
-  --switch-background: #E91E63;    
-  --ring: #F7C325;                  
-  --chart-1: #F7C325;              
-  --chart-2: #4B6F28;              
-  --chart-3: #E91E63;              
-  --chart-4: #BF360C;              
-  --chart-5: #FCF8F0;              
-  --sidebar: #0D0D0D;              /* Near black for depth */
-  --sidebar-foreground: #FCF8F0;    
-  --sidebar-primary: #F7C325;        
-  --sidebar-primary-foreground: #1A1A1A;
-  --sidebar-accent: #4B6F28;         
-  --sidebar-accent-foreground: #FFFFFF;
-  --sidebar-border: rgba(252, 248, 240, 0.1); 
-  --sidebar-ring: #F7C325;           
+  --input-background: rgba(158, 27, 74, 0.2); 
+  --switch-background: #9E1B4A;    
+  --ring: #F7C8E4;                  
+  --chart-1: #9E1B4A;              
+  --chart-2: #591521;              
+  --chart-3: #49191D;              
+  --chart-4: #281918;              
+  --chart-5: #F7C8E4;              
+  --sidebar: #0D0708;              
+  --sidebar-foreground: #F7C8E4;    
+  --sidebar-primary: #9E1B4A;        
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #591521;         
+  --sidebar-accent-foreground: #F7C8E4;
+  --sidebar-border: rgba(247, 200, 228, 0.08); 
+  --sidebar-ring: #F7C8E4;           
 }
+/* @theme inline and @layer base remain unchanged */
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);

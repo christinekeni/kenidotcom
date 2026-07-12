@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import heroImage from "../../../assets/keni4.jpg";
+import heroImage from "../../../assets/keni12.jpg";
 
 export function Hero() {
   return (
@@ -13,7 +13,7 @@ export function Hero() {
         style={{
           backgroundImage: `url(${heroImage})`,
           backgroundSize: 'cover',
-          backgroundPosition: 'center 70%',
+          backgroundPosition: 'center 45%',
           backgroundRepeat: 'no-repeat'
         }}
       >

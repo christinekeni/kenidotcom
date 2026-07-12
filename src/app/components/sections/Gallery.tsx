@@ -12,7 +12,7 @@ export function Gallery() {
     const loadImages = async () => {
       try {
         // This will match both .jpg and .JPG (case-insensitive)
-        const imageModules = import.meta.glob('../../../assets/keni*.{jpg,JPG,jpeg,JPEG}', { 
+        const imageModules = import.meta.glob('../../../assets/onemorechance/onemorechance*.{jpg,JPG,jpeg,JPEG}', { 
           eager: true,
           import: 'default'
         });
@@ -41,7 +41,7 @@ export function Gallery() {
               Lookbook
             </h2>
             <p className="font-sans text-primary uppercase tracking-widest text-sm font-medium">
-              On & Off Stage
+              Behind the Scenes of the One More Chance Video Shoot
             </p>
           </div>
           <div className="grid grid-cols-3 gap-6">
@@ -67,7 +67,7 @@ export function Gallery() {
             Lookbook
           </h2>
           <p className="font-sans text-primary uppercase tracking-widest text-sm font-medium">
-            On & Off Stage
+            Exclusive BTS of the One More Chance Video Shoot
           </p>
         </motion.div>
 
