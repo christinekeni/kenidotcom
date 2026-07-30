@@ -2,9 +2,10 @@ import { motion } from "motion/react";
 import { Play } from "lucide-react";
 import { useState, useEffect } from "react";
 
+// Updated video IDs - second video replaced with the new one
 const videoIds = [
   "Xk5HCNf-l4Y",
-  "Hk0-NdvGnmI",
+  "yuPuvqew3ro", // New video replacing the second one
   "tzTEccMQ6jk",
   "vjbjai4O3xU"
 ];
@@ -94,6 +95,15 @@ export function Videos() {
               transition={{ duration: 0.6, delay: i * 0.15, ease: "easeOut" }}
               className={`relative group ${i % 2 !== 0 ? 'md:mt-24' : ''}`}
             >
+              {/* "Latest" badge for the new video (second video) */}
+              {i === 1 && (
+                <div className="absolute -top-3 -right-3 z-20">
+                  <div className="bg-accent text-accent-foreground px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg">
+                    New
+                  </div>
+                </div>
+              )}
+              
               <div 
                 className="relative overflow-hidden rounded-2xl aspect-video cursor-pointer shadow-2xl border border-border hover:border-primary transition-colors"
                 onClick={() => setActiveVideo(video.id)}

@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from "motion/react";
-import { X, Heart, Sparkles, Loader2 } from "lucide-react";
+import { X, Heart, Loader2, Mail } from "lucide-react";
 import { 
   SiSpotify, 
   SiApplemusic, 
@@ -13,9 +13,6 @@ import { subscribeToKit } from "../../lib/kit";
 interface PromoPopupProps {
   isOpen: boolean;
   onClose: () => void;
-  songTitle?: string;
-  releaseDate?: string;
-  preSaveLink?: string;
   spotifyLink?: string;
   appleMusicLink?: string;
   youtubeLink?: string;
@@ -26,9 +23,6 @@ interface PromoPopupProps {
 export function PromoPopup({ 
   isOpen, 
   onClose, 
-  songTitle = "One More Chance",
-  releaseDate = "July 17th",
-  preSaveLink = "https://tr.ee/hN9MwjKVi7",
   spotifyLink = "https://open.spotify.com/artist/21LJ42jv6U2xp8xLROCAME?si=GesYVlq3RmOysDFqHUUt0w",
   appleMusicLink = "https://music.apple.com/us/artist/keni/1871144365",
   youtubeLink = "https://youtube.com/ChrstineKeni",
@@ -50,7 +44,7 @@ export function PromoPopup({
       await subscribeToKit({
         email: email,
         firstName: firstName,
-        tags: ["promo-popup", "one-more-chance"]
+        tags: ["website-popup", "newsletter"]
       });
       
       setSubmitted(true);
@@ -61,13 +55,6 @@ export function PromoPopup({
       setError(err instanceof Error ? err.message : "Something went wrong. Please try again.");
     } finally {
       setIsLoading(false);
-    }
-  };
-
-  // Function to handle pre-save with link
-  const handlePreSave = () => {
-    if (preSaveLink) {
-      window.open(preSaveLink, '_blank');
     }
   };
 
@@ -120,20 +107,14 @@ export function PromoPopup({
                   transition={{ delay: 0.2 }}
                 >
                   <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/20 rounded-full text-primary text-xs font-medium uppercase tracking-widest mb-4">
-                    <Sparkles size={12} />
-                    New Release
+                    <Mail size={12} />
+                    Newsletter
                   </div>
                   <h3 className="font-serif text-3xl font-bold text-foreground">
-                    {songTitle.split(' ').map((word, i, arr) => 
-                      i === arr.length - 1 ? (
-                        <span key={i} className="text-primary">{word}</span>
-                      ) : (
-                        <span key={i}>{word} </span>
-                      )
-                    )}
+                    Join the <span className="text-primary">Community</span>
                   </h3>
                   <p className="text-foreground/60 font-sans text-sm mt-2">
-                    Out {releaseDate} • Pre-save now
+                    Subscribe for exclusive updates
                   </p>
                 </motion.div>
               </div>
@@ -143,7 +124,7 @@ export function PromoPopup({
                 {!submitted ? (
                   <>
                     <p className="text-foreground/70 font-sans text-sm text-center mb-4">
-                      Be the first to hear it. Sign up for early access and exclusive content.
+                      Stay up to date with new music, behind-the-scenes content, and exclusive releases. Subscribe to the newsletter!
                     </p>
                     
                     <form onSubmit={handleSubmit} className="space-y-3">
@@ -178,21 +159,15 @@ export function PromoPopup({
                         ) : (
                           <>
                             <Heart size={16} />
-                            Pre-save Now
+                            Subscribe Now
                           </>
                         )}
                       </button>
                     </form>
 
-                    {/* OR you could add a separate button for the preSaveLink */}
-                    <div className="mt-3 text-center">
-                      <button
-                        onClick={handlePreSave}
-                        className="text-xs text-foreground/40 hover:text-primary font-sans transition-colors underline"
-                      >
-                        Or pre-save directly →
-                      </button>
-                    </div>
+                    <p className="text-xs text-foreground/30 font-sans text-center mt-3">
+                      No spam. Unsubscribe anytime.
+                    </p>
 
                     {/* Social platform icons */}
                     <div className="flex items-center gap-3 justify-center mt-4">
@@ -226,7 +201,7 @@ export function PromoPopup({
                         ))}
                       </div>
                       <span className="text-xs text-foreground/40 font-sans">
-                        {Math.floor(Math.random() * 500) + 100}+ fans pre-saved
+                        {Math.floor(Math.random() * 500) + 100}+ subscribers
                       </span>
                     </div>
                   </>
@@ -240,10 +215,10 @@ export function PromoPopup({
                       <Heart size={32} className="text-green-500 fill-green-500" />
                     </div>
                     <h4 className="font-serif text-xl font-bold text-foreground mb-2">
-                      You're on the list!
+                      You're subscribed!
                     </h4>
                     <p className="text-foreground/60 font-sans text-sm">
-                      We'll notify you when "{songTitle}" drops.
+                      Welcome to the community! You'll hear from us soon.
                     </p>
                   </motion.div>
                 )}
@@ -252,7 +227,7 @@ export function PromoPopup({
                   onClick={onClose}
                   className="w-full mt-4 text-xs text-foreground/40 hover:text-foreground font-sans transition-colors"
                 >
-                  No thanks, I'll listen later
+                  No thanks, I'll pass
                 </button>
               </div>
             </div>

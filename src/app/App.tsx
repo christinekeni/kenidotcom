@@ -1,3 +1,4 @@
+// app/App.tsx
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { useState, useEffect } from "react";
 import { Layout } from "./components/layout/Layout";
@@ -51,9 +52,11 @@ export default function App() {
       <PromoPopup 
         isOpen={showPopup} 
         onClose={handleClosePopup}
-        songTitle="One More Chance"
-        releaseDate="July 17th"
-        preSaveLink="#"
+        spotifyLink="https://open.spotify.com/artist/21LJ42jv6U2xp8xLROCAME?si=GesYVlq3RmOysDFqHUUt0w"
+        appleMusicLink="https://music.apple.com/us/artist/keni/1871144365"
+        youtubeLink="https://youtube.com/ChristineKeni"
+        instagramLink="https://instagram.com/ChristineKeni"
+        tiktokLink="https://tiktok.com/@ChristineKeni"
       />
     </>
   );
