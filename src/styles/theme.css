@@ -1,82 +1,109 @@
 @custom-variant dark (&:is(.dark *));
+
 :root {
   --font-size: 16px;
-  --background: #FFFFFF;           /* Clean white - lets colors pop */
-  --foreground: #281918;           /* Deep Espresso for text */
-  --card: #F7C8E4;                 /* Soft Pink cards - delicate */
-  --card-foreground: #281918;    
-  --popover: #FFFFFF;            
-  --popover-foreground: #281918; 
-  --primary: #9E1B4A;              /* Vibrant Magenta - hero color */
-  --primary-foreground: #FFFFFF;   
-  --secondary: #591521;            /* Burgundy - grounding */
-  --secondary-foreground: #F7C8E4; 
-  --muted: rgba(158, 27, 74, 0.08); /* Magenta tint */
-  --muted-foreground: #591521;   
-  --accent: #49191D;               /* Dark Cherry */
-  --accent-foreground: #F7C8E4;    
-  --destructive: #281918;          
-  --destructive-foreground: #F7C8E4;
-  --border: rgba(89, 21, 33, 0.15); 
+
+  /* --- Palette from the USHAGO cover art --- */
+  --background: #F4E3C1;          /* aged photo paper / warm beige */
+  --foreground: #1B1F6B;          /* deep blue ink */
+  --card: #FAF0DC;                /* lighter paper */
+  --card-foreground: #1B1F6B;
+  --popover: #FAF0DC;
+  --popover-foreground: #1B1F6B;
+
+  --primary: #2B3FD1;             /* scribble blue (cobalt) */
+  --primary-foreground: #F4E3C1;
+
+  --secondary: #6B8F5E;           /* faded photo green */
+  --secondary-foreground: #F4E3C1;
+
+  --muted: rgba(27, 31, 107, 0.08);
+  --muted-foreground: #4A4F8A;
+
+  --accent: #C9A24B;              /* gold / brass from the photo */
+  --accent-foreground: #1B1F6B;
+
+  --destructive: #C0392B;         /* faded red */
+  --destructive-foreground: #FFFFFF;
+
+  --border: rgba(27, 31, 107, 0.22);
   --input: transparent;
-  --input-background: rgba(158, 27, 74, 0.06);
-  --switch-background: #9E1B4A;   
+  --input-background: #FBF3E4;
+  --switch-background: #6B8F5E;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  --ring: #9E1B4A;                
-  --chart-1: #9E1B4A;              
-  --chart-2: #591521;              
-  --chart-3: #49191D;              
-  --chart-4: #281918;              
-  --chart-5: #F7C8E4;              
+  --ring: #2B3FD1;
+
+  --chart-1: #2B3FD1;
+  --chart-2: #6B8F5E;
+  --chart-3: #C9A24B;
+  --chart-4: #C0392B;
+  --chart-5: #1B1F6B;
+
   --radius: 0.625rem;
-  --sidebar: #281918;              
-  --sidebar-foreground: #F7C8E4;  
-  --sidebar-primary: #9E1B4A;      
-  --sidebar-primary-foreground: #FFFFFF;
-  --sidebar-accent: #49191D;       
-  --sidebar-accent-foreground: #F7C8E4;
-  --sidebar-border: rgba(247, 200, 228, 0.1); 
-  --sidebar-ring: #9E1B4A;         
+
+  --sidebar: #1B1F6B;
+  --sidebar-foreground: #F4E3C1;
+  --sidebar-primary: #C9A24B;
+  --sidebar-primary-foreground: #1B1F6B;
+  --sidebar-accent: #6B8F5E;
+  --sidebar-accent-foreground: #F4E3C1;
+  --sidebar-border: rgba(244, 227, 193, 0.15);
+  --sidebar-ring: #C9A24B;
+
+  /* --- Scribble tokens --- */
+  --scribble-ink: #2B3FD1;
+  --scribble-ink-soft: rgba(43, 63, 209, 0.55);
+  --scribble-width: 3px;
 }
 
 .dark {
-  --background: #1A0E0F;           /* Almost black with warmth */
-  --foreground: #F7C8E4;           
-  --card: #281918;                 
-  --card-foreground: #F7C8E4;     
-  --popover: #1A0E0F;             
-  --popover-foreground: #F7C8E4;  
-  --primary: #9E1B4A;              
-  --primary-foreground: #FFFFFF;  
-  --secondary: #591521;            
-  --secondary-foreground: #F7C8E4; 
-  --muted: rgba(247, 200, 228, 0.08); 
-  --muted-foreground: #F7C8E4;     
-  --accent: #49191D;               
-  --accent-foreground: #F7C8E4;    
-  --destructive: #F7C8E4;          
-  --destructive-foreground: #1A0E0F;
-  --border: rgba(247, 200, 228, 0.15); 
+  --background: #10143A;          /* midnight blue, like the deep ink */
+  --foreground: #F4E3C1;
+  --card: #1A1F52;
+  --card-foreground: #F4E3C1;
+  --popover: #1A1F52;
+  --popover-foreground: #F4E3C1;
+
+  --primary: #4C63FF;             /* brighter scribble blue for dark bg */
+  --primary-foreground: #10143A;
+
+  --secondary: #7FA36F;
+  --secondary-foreground: #10143A;
+
+  --muted: rgba(244, 227, 193, 0.08);
+  --muted-foreground: #B8BEDD;
+
+  --accent: #D9B25C;
+  --accent-foreground: #10143A;
+
+  --destructive: #E05A4A;
+  --destructive-foreground: #FFFFFF;
+
+  --border: rgba(244, 227, 193, 0.16);
   --input: transparent;
-  --input-background: rgba(158, 27, 74, 0.2); 
-  --switch-background: #9E1B4A;    
-  --ring: #F7C8E4;                  
-  --chart-1: #9E1B4A;              
-  --chart-2: #591521;              
-  --chart-3: #49191D;              
-  --chart-4: #281918;              
-  --chart-5: #F7C8E4;              
-  --sidebar: #0D0708;              
-  --sidebar-foreground: #F7C8E4;    
-  --sidebar-primary: #9E1B4A;        
-  --sidebar-primary-foreground: #FFFFFF;
-  --sidebar-accent: #591521;         
-  --sidebar-accent-foreground: #F7C8E4;
-  --sidebar-border: rgba(247, 200, 228, 0.08); 
-  --sidebar-ring: #F7C8E4;           
+  --input-background: #1D2258;
+  --switch-background: #7FA36F;
+  --ring: #4C63FF;
+
+  --chart-1: #4C63FF;
+  --chart-2: #7FA36F;
+  --chart-3: #D9B25C;
+  --chart-4: #E05A4A;
+  --chart-5: #F4E3C1;
+
+  --sidebar: #0B0E2C;
+  --sidebar-foreground: #F4E3C1;
+  --sidebar-primary: #D9B25C;
+  --sidebar-primary-foreground: #10143A;
+  --sidebar-accent: #6B8F5E;
+  --sidebar-accent-foreground: #F4E3C1;
+  --sidebar-border: rgba(244, 227, 193, 0.1);
+  --sidebar-ring: #D9B25C;
+
+  --scribble-ink: #4C63FF;
+  --scribble-ink-soft: rgba(76, 99, 255, 0.55);
 }
-/* @theme inline and @layer base remain unchanged */
 
 @theme inline {
   --color-background: var(--background);
@@ -117,6 +144,10 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Scribble tokens exposed to Tailwind */
+  --color-scribble: var(--scribble-ink);
+  --color-scribble-soft: var(--scribble-ink-soft);
 }
 
 @layer base {
@@ -127,11 +158,6 @@
   body {
     @apply bg-background text-foreground;
   }
-
-  /**
-  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
-  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
-  */
 
   html {
     font-size: var(--font-size);
@@ -177,5 +203,245 @@
     font-size: var(--text-base);
     font-weight: var(--font-weight-normal);
     line-height: 1.5;
+  }
+
+  /* Global SVG wobble filter host */
+  .scribble-wobble-svg {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+  }
+}
+
+/* =========================================================
+   SCRIBBLE UTILITIES
+   Hand-drawn blue-ink doodles, like the USHAGO cover art.
+   ========================================================= */
+
+@layer utilities {
+  /* Base scribble: blue ink, rounded caps, slightly wobbly */
+  .scribble {
+    color: var(--scribble-ink);
+    stroke: var(--scribble-ink);
+    stroke-width: var(--scribble-width);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+    filter: url(#scribble-wobble);
+  }
+
+  .scribble-soft {
+    color: var(--scribble-ink-soft);
+    stroke: var(--scribble-ink-soft);
+  }
+
+  /* --- Scribble underline (like "USHAGO" / "KENI" labels) --- */
+  .scribble-underline {
+    position: relative;
+    display: inline-block;
+  }
+  .scribble-underline::after {
+    content: "";
+    position: absolute;
+    left: -0.1em;
+    right: -0.1em;
+    bottom: -0.28em;
+    height: 0.28em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C 30 2, 55 11, 85 6 S 140 2, 170 8 S 192 5, 198 7' fill='none' stroke='%232B3FD1' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    pointer-events: none;
+  }
+
+  /* --- Scribble circle / loop around an element --- */
+  .scribble-circle {
+    position: relative;
+  }
+  .scribble-circle::before {
+    content: "";
+    position: absolute;
+    inset: -0.35em -0.5em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 60' preserveAspectRatio='none'%3E%3Cpath d='M8 30 C 6 8, 40 2, 62 6 S 114 10, 112 28 S 84 56, 58 54 S 10 52, 8 30' fill='none' stroke='%232B3FD1' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    pointer-events: none;
+    opacity: 0.9;
+  }
+
+  /* --- Thinner scribble circle (for large display text) --- */
+  .scribble-circle-thin {
+    position: relative;
+  }
+  .scribble-circle-thin::before {
+    content: "";
+    position: absolute;
+    inset: -0.2em -0.35em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 60' preserveAspectRatio='none'%3E%3Cpath d='M8 30 C 6 10, 40 4, 62 8 S 112 12, 110 28 S 84 54, 58 52 S 10 50, 8 30' fill='none' stroke='%232B3FD1' stroke-width='1.75' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    pointer-events: none;
+    opacity: 0.9;
+  }
+
+  /* --- Scribble cross-out / strikethrough --- */
+  .scribble-strike {
+    position: relative;
+  }
+  .scribble-strike::after {
+    content: "";
+    position: absolute;
+    left: -0.2em;
+    right: -0.2em;
+    top: 50%;
+    height: 0.25em;
+    transform: translateY(-50%) rotate(-2deg);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6 C 50 2, 120 9, 198 4' fill='none' stroke='%232B3FD1' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    pointer-events: none;
+  }
+
+  /* --- Scribble arrow (hand-drawn) --- */
+  .scribble-arrow {
+    display: inline-block;
+    width: 1.2em;
+    height: 1.2em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M4 20 C 12 14, 22 12, 34 16' fill='none' stroke='%232B3FD1' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M26 8 C 30 11, 33 14, 35 17 C 31 18, 27 19, 23 22' fill='none' stroke='%232B3FD1' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: contain;
+    pointer-events: none;
+  }
+
+  /* --- Scribble frame around cards --- */
+  .scribble-frame {
+    position: relative;
+  }
+  .scribble-frame::before {
+    content: "";
+    position: absolute;
+    inset: -6px;
+    border-radius: inherit;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' preserveAspectRatio='none'%3E%3Cpath d='M12 14 C 80 6, 220 10, 288 12 C 292 60, 290 140, 288 188 C 220 194, 80 190, 12 188 C 8 140, 10 60, 12 14' fill='none' stroke='%232B3FD1' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    pointer-events: none;
+    opacity: 0.85;
+  }
+
+  /* --- Scribble text (rough hand-drawn feel) --- */
+  .scribble-text {
+    color: var(--scribble-ink);
+    font-family: "Comic Sans MS", "Marker Felt", "Bradley Hand", cursive;
+    letter-spacing: 0.02em;
+  }
+
+  /* --- Scribble fill background (hatched look) --- */
+  .scribble-fill {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      var(--scribble-ink) 0px,
+      var(--scribble-ink) 2px,
+      transparent 2px,
+      transparent 6px
+    );
+    opacity: 0.25;
+  }
+}
+
+/* =========================================================
+   SCRIBBLE RING + SHAPES (mask-based, follow --scribble-ink)
+   ========================================================= */
+
+@layer utilities {
+  /* Ring container around the word — sized to wrap the inline-block KENI span */
+  .scribble-ring {
+  position: absolute;
+  inset: -0.35em -0.55em;
+  pointer-events: none;
+  z-index: 0;
+}
+
+  /* Base shape: fills its box, mask follows --scribble-ink in light + dark */
+  .scribble-shape {
+    position: absolute;
+    display: block;
+    background-color: var(--scribble-ink);
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+    -webkit-mask-position: center;
+    mask-position: center;
+    animation: scribble-pop 0.5s ease-out backwards;
+  }
+
+  @keyframes scribble-pop {
+    from { opacity: 0; transform: scale(0.4) rotate(-15deg); }
+    to   { transform: scale(1) rotate(0deg); }
+  }
+
+  /* --- Individual shape masks (tightly cropped viewBoxes) --- */
+  .scribble-star {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='3 3 34 34'%3E%3Cpath d='M20 3 L24 16 L37 16 L27 24 L31 37 L20 29 L9 37 L13 24 L3 16 L16 16 Z' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='3 3 34 34'%3E%3Cpath d='M20 3 L24 16 L37 16 L27 24 L31 37 L20 29 L9 37 L13 24 L3 16 L16 16 Z' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E");
+  }
+
+  .scribble-squiggle {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='1 3 78 24'%3E%3Cpath d='M4 15 C 10 4, 18 26, 26 15 S 42 4, 50 15 S 66 26, 76 15' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='1 3 78 24'%3E%3Cpath d='M4 15 C 10 4, 18 26, 26 15 S 42 4, 50 15 S 66 26, 76 15' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+  }
+
+  .scribble-zigzag {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 6 76 18'%3E%3Cpath d='M4 22 L14 8 L24 22 L34 8 L44 22 L54 8 L64 22 L76 8' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 6 76 18'%3E%3Cpath d='M4 22 L14 8 L24 22 L34 8 L44 22 L54 8 L64 22 L76 8' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  }
+
+  .scribble-spiral {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='6 8 28 28'%3E%3Cpath d='M20 20 C 20 14, 26 14, 26 20 S 20 28, 14 24 S 12 12, 20 10 S 32 14, 32 22 S 28 34, 18 34 S 6 26, 8 16' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='6 8 28 28'%3E%3Cpath d='M20 20 C 20 14, 26 14, 26 20 S 20 28, 14 24 S 12 12, 20 10 S 32 14, 32 22 S 28 34, 18 34 S 6 26, 8 16' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E");
+  }
+
+  .scribble-diamond {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='3 2 34 36'%3E%3Cpath d='M20 4 L35 20 L20 36 L5 20 Z' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='3 2 34 36'%3E%3Cpath d='M20 4 L35 20 L20 36 L5 20 Z' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E");
+  }
+
+  .scribble-triangle {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 3 36 33'%3E%3Cpath d='M20 5 L36 34 L4 34 Z' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 3 36 33'%3E%3Cpath d='M20 5 L36 34 L4 34 Z' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E");
+  }
+
+  .scribble-burst {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 2 36 36'%3E%3Cpath d='M20 2 L23 14 L35 8 L27 19 L38 24 L26 26 L30 38 L20 30 L10 38 L14 26 L2 24 L13 19 L5 8 L17 14 Z' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 2 36 36'%3E%3Cpath d='M20 2 L23 14 L35 8 L27 19 L38 24 L26 26 L30 38 L20 30 L10 38 L14 26 L2 24 L13 19 L5 8 L17 14 Z' fill='none' stroke='black' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E");
+  }
+
+  .scribble-wave {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='1 6 98 28'%3E%3Cpath d='M4 20 C 14 6, 24 34, 34 20 S 54 6, 64 20 S 84 34, 96 20' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='1 6 98 28'%3E%3Cpath d='M4 20 C 14 6, 24 34, 34 20 S 54 6, 64 20 S 84 34, 96 20' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+  }
+
+  .scribble-cross {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='6 6 28 28'%3E%3Cpath d='M8 8 L32 32 M32 8 L8 32' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='6 6 28 28'%3E%3Cpath d='M8 8 L32 32 M32 8 L8 32' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E");
+  }
+
+  .scribble-dot {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 2 16 16'%3E%3Ccircle cx='10' cy='10' r='6' fill='black'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='2 2 16 16'%3E%3Ccircle cx='10' cy='10' r='6' fill='black'/%3E%3C/svg%3E");
+  }
+}
+
+/* Subtle grain over everything, like the aged photo */
+@layer utilities {
+  .photo-grain::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.06;
+    z-index: 9999;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 }

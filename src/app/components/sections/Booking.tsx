@@ -40,20 +40,74 @@ export function Booking() {
 
   return (
     <section id="booking" className="py-24 bg-background relative overflow-hidden">
-      <div className="max-w-4xl mx-auto px-6">
+      {/* --- Scattered scribbles across the Booking section --- */}
+      <div className="absolute inset-0 z-0 pointer-events-none" aria-hidden="true">
+        {/* top-left */}
+        <span className="scribble-shape scribble-squiggle top-[6%] left-[3%] w-14 h-7 opacity-25 rotate-6" style={{ animationDelay: "0.1s" }} />
+        <span className="scribble-shape scribble-star top-[12%] left-[10%] w-4 h-4 opacity-30 rotate-25" style={{ animationDelay: "0.2s" }} />
+        <span className="scribble-shape scribble-burst top-[4%] left-[20%] w-9 h-9 opacity-20" style={{ animationDelay: "0.3s" }} />
+
+        {/* top-right */}
+        <span className="scribble-shape scribble-zigzag top-[8%] right-[5%] w-14 h-8 opacity-25 -rotate-8" style={{ animationDelay: "0.2s" }} />
+        <span className="scribble-shape scribble-diamond top-[16%] right-[11%] w-6 h-6 opacity-30 rotate-12" style={{ animationDelay: "0.4s" }} />
+        <span className="scribble-shape scribble-spiral top-[4%] right-[20%] w-9 h-9 opacity-20" style={{ animationDelay: "0.5s" }} />
+
+        {/* mid-left */}
+        <span className="scribble-shape scribble-wave top-[40%] left-[2%] w-14 h-7 opacity-20 -rotate-4" style={{ animationDelay: "0.5s" }} />
+        <span className="scribble-shape scribble-cross top-[52%] left-[6%] w-5 h-5 opacity-25 rotate-15" style={{ animationDelay: "0.7s" }} />
+        <span className="scribble-shape scribble-dot top-[64%] left-[4%] w-2.5 h-2.5 opacity-40" style={{ animationDelay: "0.8s" }} />
+        <span className="scribble-shape scribble-triangle top-[76%] left-[7%] w-6 h-6 opacity-25 -rotate-18" style={{ animationDelay: "0.9s" }} />
+
+        {/* mid-right */}
+        <span className="scribble-shape scribble-squiggle top-[44%] right-[3%] w-14 h-7 opacity-20 rotate-10" style={{ animationDelay: "0.6s" }} />
+        <span className="scribble-shape scribble-triangle top-[56%] right-[9%] w-6 h-6 opacity-25 -rotate-18" style={{ animationDelay: "0.9s" }} />
+        <span className="scribble-shape scribble-star top-[68%] right-[4%] w-4 h-4 opacity-30 rotate-40" style={{ animationDelay: "1.1s" }} />
+        <span className="scribble-shape scribble-cross top-[80%] right-[8%] w-5 h-5 opacity-25 rotate-20" style={{ animationDelay: "1.2s" }} />
+
+        {/* bottom-left */}
+        <span className="scribble-shape scribble-burst bottom-[10%] left-[5%] w-8 h-8 opacity-20" style={{ animationDelay: "1.0s" }} />
+        <span className="scribble-shape scribble-zigzag bottom-[4%] left-[14%] w-12 h-7 opacity-20 rotate-5" style={{ animationDelay: "1.2s" }} />
+        <span className="scribble-shape scribble-diamond bottom-[16%] left-[3%] w-5 h-5 opacity-25" style={{ animationDelay: "1.3s" }} />
+
+        {/* bottom-right */}
+        <span className="scribble-shape scribble-wave bottom-[12%] right-[4%] w-12 h-6 opacity-20 rotate-8" style={{ animationDelay: "1.1s" }} />
+        <span className="scribble-shape scribble-spiral bottom-[5%] right-[11%] w-8 h-8 opacity-20" style={{ animationDelay: "1.3s" }} />
+        <span className="scribble-shape scribble-cross bottom-[18%] right-[2%] w-5 h-5 opacity-25 -rotate-10" style={{ animationDelay: "1.4s" }} />
+      </div>
+
+      <div className="max-w-4xl mx-auto px-6 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          className="text-center mb-16"
+          className="text-center mb-16 relative"
         >
-          <h2 className="font-serif text-5xl md:text-6xl text-foreground mb-4">Book Keni</h2>
+          {/* Scribble accents around the heading */}
+          <span
+            className="scribble-shape scribble-star absolute -top-4 left-1/3 w-4 h-4 opacity-50 rotate-20 hidden md:block"
+            style={{ animationDelay: "0.2s" }}
+            aria-hidden="true"
+          />
+          <span
+            className="scribble-shape scribble-burst absolute -top-2 right-1/3 w-8 h-8 opacity-35 hidden md:block"
+            style={{ animationDelay: "0.4s" }}
+            aria-hidden="true"
+          />
+          <span
+            className="scribble-shape scribble-squiggle absolute -bottom-6 left-1/2 -translate-x-1/2 w-12 h-6 opacity-35 -rotate-3 hidden md:block"
+            style={{ animationDelay: "0.6s" }}
+            aria-hidden="true"
+          />
+
+          <h2 className="font-serif text-5xl md:text-6xl text-foreground mb-4">
+            <span className="scribble-circle-thin relative inline-block">Book Keni</span>
+          </h2>
         </motion.div>
 
         <form 
           ref={formRef}
           onSubmit={sendEmail}
-          className="bg-card p-10 md:p-16 rounded-[3rem] shadow-2xl border border-foreground/5 relative overflow-hidden group"
+          className="bg-card p-10 md:p-16 rounded-[3rem] shadow-2xl border border-foreground/5 relative overflow-hidden group scribble-frame"
         >
           <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full blur-3xl transform translate-x-10 -translate-y-10 group-hover:bg-primary/20 transition-colors" />
 
@@ -135,7 +189,24 @@ export function Booking() {
             </motion.div>
           )}
 
-          <div className="text-center">
+          <div className="text-center relative">
+            {/* Scribble accents around the submit button */}
+            <span
+              className="scribble-shape scribble-star absolute -top-4 left-1/2 -translate-x-32 w-5 h-5 opacity-50 rotate-25"
+              style={{ animationDelay: "0.3s" }}
+              aria-hidden="true"
+            />
+            <span
+              className="scribble-shape scribble-squiggle absolute -bottom-6 left-1/2 translate-x-28 w-12 h-6 opacity-40 -rotate-6"
+              style={{ animationDelay: "0.5s" }}
+              aria-hidden="true"
+            />
+            <span
+              className="scribble-shape scribble-diamond absolute -right-6 top-1/2 -translate-y-1/2 w-6 h-6 opacity-35 rotate-12 hidden md:block"
+              style={{ animationDelay: "0.7s" }}
+              aria-hidden="true"
+            />
+
             <motion.button 
               type="submit"
               disabled={isSubmitting}

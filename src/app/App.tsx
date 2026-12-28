@@ -33,7 +33,24 @@ export default function App() {
   };
 
   return (
-    <>
+    <div className="photo-grain">
+      {/* Global SVG wobble filter for hand-drawn scribble elements */}
+      <svg className="scribble-wobble-svg" aria-hidden="true" focusable="false">
+        <filter id="scribble-wobble">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.02"
+            numOctaves="3"
+            result="noise"
+          />
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="noise"
+            scale="2"
+          />
+        </filter>
+      </svg>
+
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Layout />}>
@@ -45,12 +62,12 @@ export default function App() {
             <Route path="booking" element={<BookingPage />} />
           </Route>
           {/* Promo page without Layout for full-screen experience */}
-          <Route path="onemorechance" element={<PromoPage />} />
+          <Route path="ushago" element={<PromoPage />} />
         </Routes>
       </BrowserRouter>
-      
-      <PromoPopup 
-        isOpen={showPopup} 
+
+      <PromoPopup
+        isOpen={showPopup}
         onClose={handleClosePopup}
         spotifyLink="https://open.spotify.com/artist/21LJ42jv6U2xp8xLROCAME?si=GesYVlq3RmOysDFqHUUt0w"
         appleMusicLink="https://music.apple.com/us/artist/keni/1871144365"
@@ -58,6 +75,6 @@ export default function App() {
         instagramLink="https://instagram.com/ChristineKeni"
         tiktokLink="https://tiktok.com/@ChristineKeni"
       />
-    </>
+    </div>
   );
 }
