@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import heroImage from "../../../assets/keni13.jpeg";
+import heroImage from "../../../assets/keni14.jpg";
 
 export function Hero() {
   return (
@@ -7,13 +7,13 @@ export function Hero() {
       {/* Background Image with Parallax/Zoom Effect */}
       <motion.div
         className="absolute inset-0 z-0"
-        initial={{ scale: 1.2, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
+        initial={{ scale: 1.4, opacity: 0 }}
+        animate={{ scale: 1.2, opacity: 1 }}
         transition={{ duration: 2.5, ease: "easeOut" }}
         style={{
           backgroundImage: `url(${heroImage})`,
           backgroundSize: 'cover',
-          backgroundPosition: 'center 35%',
+          backgroundPosition: 'center 60%',
           backgroundRepeat: 'no-repeat'
         }}
       >
